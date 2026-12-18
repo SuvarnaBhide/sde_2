@@ -1,0 +1,9 @@
+.idea/
+interviewcodingpractise
+lld-lowleveldesign
+
+target/
+*.iml
+.vscode/
+.gradle/
+build/
